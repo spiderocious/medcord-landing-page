@@ -1,0 +1,72 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Surgical-paper tokens — same palette as MedCord's design system. */
+@layer base {
+  :root {
+    --paper: #f4efe6;
+    --paper-deep: #ece5d6;
+    --sheet: #fbf7ef;
+    --sheet-edge: #d9d0bb;
+    --ink: #181613;
+    --ink-2: #3c3833;
+    --ink-3: #6e665b;
+    --ink-4: #a39a8a;
+    --hair: #d9d0bb;
+    --hair-soft: #e6dfcf;
+
+    --green-50: #f0fdf4;
+    --green-200: #bbf7d0;
+    --green-300: #86efac;
+    --green-700: #15803d;
+    --green-800: #166534;
+
+    --crit: #b42318;
+    --crit-bg: #fef3f2;
+    --warn: #b25e09;
+    --warn-bg: #fdf6e3;
+  }
+
+  html,
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    font-size: 15px;
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    font-feature-settings: 'ss01', 'kern', 'calt';
+  }
+
+  ::selection {
+    background: rgba(22, 163, 74, 0.22);
+    color: var(--ink);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0ms !important;
+    }
+  }
+}
+
+/* Subtle paper-grain background applied to the whole canvas. */
+.bg-paper-grain {
+  background-color: var(--paper);
+  background-image:
+    radial-gradient(rgba(110, 102, 91, 0.06) 1px, transparent 1px),
+    radial-gradient(rgba(110, 102, 91, 0.04) 1px, transparent 1px);
+  background-size:
+    24px 24px,
+    7px 7px;
+  background-position:
+    0 0,
+    11px 13px;
+}
