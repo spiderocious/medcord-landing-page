@@ -5,19 +5,19 @@
  */
 export const SITE = {
   name: 'MedCord',
-  productLine: 'Medcord',
+  productLine: 'MedCord',
   tagline: 'The hospital management platform.',
   hero:
     'A single workspace for patient management, EMR, labs, equipment, and the people who run them. Calm by default. Loud when it matters.',
   description:
     'MedCord is a multi-tenant hospital management platform. One workspace for patient registration, EMR, labs, equipment, staff, and inter-hospital transfers — designed to be calm at the desk and loud only when something is critical.',
-  url: 'https://MedCord.app',
-  /** Demo intent form provided by the team. */
-  demoFormUrl: 'https://forms.gle/3XcjsgbcZJXVGfJi7',
+  url: 'https://usemedcord.xyz',
+  /** Live application — the product is in production. */
+  appUrl: 'https://app.usemedcord.xyz/',
+  /** Walkthrough recording of the owner/admin overview. */
+  demoVideoUrl: 'https://pub-53afe2d11754468183aa3396aabb7d0a.r2.dev/owner-overview.mp4',
   ogImage: '/og.svg',
   twitter: '@MedCord',
-  hospital: "",
-  volume: '',
 } as const;
 
 export const MODULES = [
