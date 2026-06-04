@@ -1,4 +1,4 @@
-import type { GetStaticProps, NextPage } from 'next';
+import type { NextPage } from 'next';
 
 import { CtaSection } from '@/components/cta-section';
 import { Hero } from '@/components/hero';
@@ -7,14 +7,9 @@ import { PageFooter } from '@/components/page-footer';
 import { PageHeader } from '@/components/page-header';
 import { PrinciplesSection } from '@/components/principles-section';
 import { Seo } from '@/components/seo';
+import { WalkthroughSection } from '@/components/walkthrough-section';
 
-interface HomeProps {
-  /** Build timestamp surfaced via getStaticProps so the year in the footer
-   * stays correct even when SSR is bypassed by edge caching. */
-  builtAt: string;
-}
-
-const Home: NextPage<HomeProps> = () => {
+const Home: NextPage = () => {
   return (
     <>
       <Seo />
@@ -23,19 +18,12 @@ const Home: NextPage<HomeProps> = () => {
         <Hero />
         <ModulesSection />
         <PrinciplesSection />
+        <WalkthroughSection />
         <CtaSection />
       </main>
       <PageFooter />
     </>
   );
-};
-
-export const getStaticProps: GetStaticProps<HomeProps> = async () => {
-  return {
-    props: {
-      builtAt: new Date().toISOString(),
-    },
-  };
 };
 
 export default Home;

@@ -25,9 +25,9 @@ export function Hero() {
             {SITE.hero}
           </p>
           <div className="mt-9 flex flex-wrap items-center gap-3">
-            <CtaButton href={SITE.demoFormUrl}>Request a demo</CtaButton>
-            <CtaButton href="#modules" variant="secondary" external={false}>
-              See the modules
+            <CtaButton href={SITE.appUrl}>Get Started</CtaButton>
+            <CtaButton href="#demo" variant="secondary" external={false}>
+              Watch the walkthrough
             </CtaButton>
           </div>
           <p className="mt-5 font-mono text-[11px] uppercase tracking-overline text-ink-3">
